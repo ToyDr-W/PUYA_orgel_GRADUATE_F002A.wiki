@@ -57,9 +57,12 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
   <img src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" alt="基板レイアウト 表面" width="45%">
+  <br>
+  <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
+  <br>
   <img src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" alt="基板レイアウト 裏面" width="45%">
   <br>
-  <em>▲ 基板レイアウト表面（左上：EasyEDA画面 / 左下：3Dイメージ）    /    ▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
+  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
 </p>
 
