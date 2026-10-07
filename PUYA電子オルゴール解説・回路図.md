@@ -56,19 +56,16 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-  <img src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" alt="基板レイアウト 表面" width="80%">
+  <img src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" alt="基板レイアウト 表面" width="45%">
+  <img src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" alt="基板レイアウト 裏面" width="45%">
   <br>
-  <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
-
-
-  <img src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" alt="基板レイアウト 裏面" width="80%">
+  <em>▲ 基板レイアウト表面（左上：EasyEDA画面 / 左下：3Dイメージ）    /    ▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
-  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
 </p>
 
-### 💡 プロトタイプと面実装（SMD）の練習
-1. **フラックスの活用**: 表面実装IC（CVD0等）のはんだ付けには、フラックスを塗布して41秒〜37秒程度で素早く作業するのがコツです。
-2. **CVD（コンデンサ）チューニング**: スズメッキ線等でのパターン微調整。
+### 💡 プロトタイプで面実装（SMD）の練習
+1. **フラックスの活用**: 表面実装IC（PY32 MX612等）のはんだ付けには、フラックスを塗布して素早く作業するのがコツです。
+2. **CVD（タッチセンサー）チューニング**: プロジェクトのメインソースで微調整が可能。
 
 ---
 
@@ -78,7 +75,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 更新情報
-- **2026/10/05 (v1.4)**: `voiceS_GRADUATE` プロジェクトのカスタムフォルダを公開。一部バグ修正とアップデート。
+- **2026/10/05 (Rev 1.2)**: `voiceS_GRADUATE` プロジェクトのカスタムフォルダを公開。一部バグ修正とアップデート。
 - **2026/10/03**: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。SPI-ADPCMサポート。
 
 </details>
@@ -89,4 +86,4 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 - **開発者ブログ**: <a href="https://tutujith.blog.fc2.com/blog-entry-1077.html" target="_blank">ＰＵＹＡ電子オルゴールVer1_4（ＡＤＰＣＭをサポート） - 名張市つつじが丘おもちゃ病院</a>
 - **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ）](https://blog.canpan.info/charts/archive/527)
 - **実機動作動画**: [YouTube 動作確認動画](https://youtu.be)
-- **使用ツール**: EasyEDA / JLCPCB
+- **開発環境・基板設計ツール**: Keil MDK uVision5 / EasyEDA STD / JLCPCB
