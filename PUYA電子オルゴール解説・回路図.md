@@ -26,13 +26,18 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 ## 📂 リポジトリの構成 (格納ファイル案内)
 
-本リポジトリには、以下の設計データおよびプログラムが格納されています。
+本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
 
-| フォルダ・ファイル名 | 内容説明 | 開発環境 / ツール |
+| フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
 | :--- | :--- | :--- |
-| `firmware/` | マイコン（PY32F002A）用のC言語ソースコード | EasyEDA / 各種コンパイラ |
-| `hardware/` | 回路図データ（Schema）および基板レイアウト（PCB） | EasyEDA |
-| `voice_data/` | 再生用の音声サンプルデータ（voiceS_GRADUATE） | - |
+| **orgel1_4/** | PUYA電子オルゴール Ver1.4 プロジェクト本体 | 各種ソースコード、インクルードファイル一式 |
+| ├── **orgel_SW_F002A_8/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx` (開発環境用プロジェクト) |
+| ├── **orgel_SW_F002A_16/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`dev_F002A_16.c` など |
+| ├── **orgel_SW_F002A_20/** | 20ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`dev_F002A_20.c` など |
+| ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
+| └── **tool_voice/** | 音声データの変換・処理用ツール群 | `txt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
+| **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
+| **onpu_XXXX.asm** | 各種メロディ・効果音の音符データ群 | `onpu_ANPANMAN.asm` 〜 `onpu_FURUSATO.asm` など多数の楽曲データ |
 
 ---
 
@@ -67,6 +72,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 ---
 
 ## 📝 参考文献・リンク
+- **開発者ブログ**: <a href="https://tutujith.blog.fc2.com/blog-entry-1077.html" target="_blank">ＰＵＹＡ電子オルゴールVer1_4（ＡＤＰＣＭをサポート） - 名張市つつじが丘おもちゃ病院</a>
 - **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ）](https://blog.canpan.info/charts/archive/527)
 - **実機動作動画**: [YouTube 動作確認動画](https://youtu.be)
 - **使用ツール**: EasyEDA / JLCPCB
