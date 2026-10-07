@@ -31,7 +31,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 | フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
 | :---- | :--- | :--- |
-| **orgel1_4/** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ、共通ファイル置き場 |
+| **[PUYA_orgel_GRADUATE_F002A](https://github.com/ToyDr-W/PUYA_orgel_GRADUATE_F002A)/** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ、共通ファイル置き場 |
 | ├── **orgel_GRADUATE_F002A_8/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **orgel_GRADUATE_F002A_16/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
