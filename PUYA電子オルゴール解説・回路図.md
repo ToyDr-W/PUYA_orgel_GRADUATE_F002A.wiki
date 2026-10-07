@@ -53,8 +53,6 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 <br>
 
 ### 🗺 基板レイアウト (PCB Layout)
-<img width="940" height="1240" alt="orgel_GRADUATE_F002A_16 (1)" src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" />
-<img width="1057" height="715" alt="orgel_GRADUATE_F002A_16 (2)" src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" />
 
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
