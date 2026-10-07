@@ -69,6 +69,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
+
   <img src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" alt="基板レイアウト 裏面" width="45%">
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
