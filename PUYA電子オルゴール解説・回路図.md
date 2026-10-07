@@ -44,9 +44,8 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 ## 📊 回路図・基板レイアウト・プロトタイプ
 
 ### ⚙ 回路図 (Circuit Schematic)
-### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-  <img src="https://github.com" alt="回路図 (Circuit Schematic)" width="80%">
+  <img src="https://github.com/user-attachments/assets/5d061bb9-e4ac-4426-93e8-1664690587ff" alt="回路図 (Circuit Schematic)" width="80%">
   <br>
   <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
 </p>
