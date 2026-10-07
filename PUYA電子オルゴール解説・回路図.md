@@ -53,6 +53,11 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 ## 📊 回路図・基板レイアウト・プロトタイプ
 
+新人ドクターを迎えてマイコン換装の技術も次世代への承継を念頭に、我流のやり方を見直しました。
+初心者でも簡単に無料で新しい部品を使った回路が作れるようなソフトを探していたのですが、おあつらえ向きな「EasyEDA」というソフトと、日本語での[ 導入チュートリアル ](https://youtu.be/f1jv_B2dU3c?si=TX5pJxuUM355UPdr)を見つけました。
+
+部品ライブラリに PY32F002A を発見、今後はこのソフトを使っていく予定で、基板レイアウトの練習がてら、オリジナル基板の発注までを一気通貫で体験しました。
+
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5d061bb9-e4ac-4426-93e8-1664690587ff" alt="回路図 (Circuit Schematic)" width="80%">
