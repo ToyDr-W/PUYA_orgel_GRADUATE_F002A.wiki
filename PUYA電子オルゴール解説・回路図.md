@@ -53,13 +53,18 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 <br>
 
 ### 🗺 基板レイアウト (PCB Layout)
+<img width="940" height="1240" alt="orgel_GRADUATE_F002A_16 (1)" src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" />
+<img width="1057" height="715" alt="orgel_GRADUATE_F002A_16 (2)" src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" />
 
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-  <img src="基板表面のURL" alt="基板レイアウト 表面" width="45%">
-  <img src="基板裏面のURL" alt="基板レイアウト 裏面" width="45%">
+  <img src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" alt="基板レイアウト 表面" width="80%">
   <br>
-  <em>▲ 基板レイアウト（左：表面 / 右：裏面）ベタGNDノイズ対策仕様</em>
+  <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
+
+  <img src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" alt="基板レイアウト 裏面" width="80%">
+  <br>
+  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
 </p>
 
 ### 💡 プロトタイプと面実装（SMD）の練習
