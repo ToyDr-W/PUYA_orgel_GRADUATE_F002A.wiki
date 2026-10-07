@@ -84,6 +84,13 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
 2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
+<img src="https://github.com/user-attachments/assets/b5408cc8-f927-4564-9822-16aa7b7236d5" alt="261004_GRADUATE (0)" width="45%">
+
+
+<img src="https://github.com/user-attachments/assets/918297a7-33f5-4bb5-ad27-0e0875e74cf3" alt="261004_SNOW_MIKU" width="45%">
+
+
+<img src="https://github.com/user-attachments/assets/e397bdcd-33c8-4351-b9df-66618970af80" alt="261004_GRADUATE (1)" width="45%">
 
 ---
 
