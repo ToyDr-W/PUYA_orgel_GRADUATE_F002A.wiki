@@ -97,5 +97,5 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 ## 📝 参考文献・リンク
 - **開発者ブログ**: <a href="https://tutujith.blog.fc2.com/blog-entry-1077.html" target="_blank">ＰＵＹＡ電子オルゴールVer1_4（ＡＤＰＣＭをサポート） - 名張市つつじが丘おもちゃ病院</a>
 - **解説ブログ**: <a href="https://blog.canpan.info/charts/archive/527" target="_blank">おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ）</a>
-- **実機動作動画**: <a href="https://youtu.be/FwJ6YM8uWrc22 target="_blank">YouTube 動作確認動画</a>
+- **実機動作動画**: <a href="https://youtu.be/FwJ6YM8uWrc222 target="_blank">YouTube 動作確認動画</a>
 - **開発環境・基板設計ツール**: Keil MDK uVision5 / EasyEDA STD / JLCPCB
