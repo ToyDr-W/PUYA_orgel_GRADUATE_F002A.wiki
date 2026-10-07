@@ -43,14 +43,23 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 ## 📊 回路図・基板レイアウト・プロトタイプ
 
-### ⚙️ 回路図 (Circuit Schematic)
-*(ここに回路図の画像 `orgel_SW_F002A_16_SPI_BTL.png` などを配置)*
-![回路図](path/to/your/image.png)
+### ⚙ 回路図 (Circuit Schematic)
+<p align="center">
+  <img src="回路図のURL" alt="回路図 (Circuit Schematic)" width="80%">
+  <br>
+  <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
+</p>
 
-### 🗺️ 基板レイアウト (PCB Layout)
-ベタGND（メッシュパターン）の配置工夫など、ノイズ対策を施した2層基板設計です。
-*(ここに表面・裏面の基板画像を配置)*
-<img src="path/to/layout1.png" width="45%"> <img src="path/to/layout2.png" width="45%">
+<br>
+
+### 🗺 基板レイアウト (PCB Layout)
+<p align="center">
+  <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
+  <img src="基板表面のURL" alt="基板レイアウト 表面" width="45%">
+  <img src="基板裏面のURL" alt="基板レイアウト 裏面" width="45%">
+  <br>
+  <em>▲ 基板レイアウト（左：表面 / 右：裏面）ベタGNDノイズ対策仕様</em>
+</p>
 
 ### 💡 プロトタイプと面実装（SMD）の練習
 1. **フラックスの活用**: 表面実装IC（CVD0等）のはんだ付けには、フラックスを塗布して41秒〜37秒程度で素早く作業するのがコツです。
