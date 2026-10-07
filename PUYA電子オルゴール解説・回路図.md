@@ -30,12 +30,13 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 | フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
 | :--- | :--- | :--- |
-| **orgel1_4/** | PUYA電子オルゴール Ver1.4 プロジェクト本体 | 各種ソースコード、インクルードファイル一式 |
-| ├── **orgel_SW_F002A_8/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx` (開発環境用プロジェクト) |
-| ├── **orgel_SW_F002A_16/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`dev_F002A_16.c` など |
-| ├── **orgel_SW_F002A_20/** | 20ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`dev_F002A_20.c` など |
+| **orgel1_4/** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境、共通設定ファイル一式 |
+| ├── **orgel_GRADUATE_F002A_8/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c` など |
+| ├── **orgel_SW_F002A_16/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c` など |
 | ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
 | └── **tool_voice/** | 音声データの変換・処理用ツール群 | `txt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
+| └── **voice_Mirrorna/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
+| └── **voiceS_GRADUATE/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
 | **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
 | **onpu_XXXX.asm** | 各種メロディ・効果音の音符データ群 | `onpu_ANPANMAN.asm` 〜 `onpu_FURUSATO.asm` など多数の楽曲データ |
 
