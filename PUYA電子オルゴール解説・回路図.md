@@ -41,12 +41,14 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 | **apl_xxxx.c** | プロジェクト共通のアプリ機能ソースコード | アプリ機能別の処理ロジック |
 | **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
 | **dev_xxxx.c** | 共通化のためのデバイス設定ソースコード | デバイス別の処理ロジック |
-| **effect_XXXX.asm** | 内蔵効果音のソースデータ | `effect_BLINKER.asm`、`effect_KANE.asm` など |
+| **effect_XXXX.asm** | 内蔵効果音のソースコード | `effect_BLINKER.asm`、`effect_KANE.asm` など |
 | **enve_XXXX.asm** | オルゴール曲の減衰波形データ | `enve_EXP.asm`、`enve_TREMOLO.asm`、`enve_VIB.asm` など |
 | **func_xxxx.c** | プロジェクト共通の操作処理ソースコード | 操作別の処理ロジック |
 | **onpu_XXXX.asm** | オルゴール曲の音符データ群 | `onpu_ANPANMAN.asm` 〜 `onpu_FURUSATO.asm` など多数の楽曲データ |
+| **orgel.???** | オルゴールエンジン部 | `orgel.h`、`orgel.inc`、`orgel.c` |
+| **pitch_XXXX.asm** | ピッチ制御のソースコード | `song_ANPANMAN.asm` 〜 `song_FURUSATO.asm` など多数の楽曲データ |
 | **song_XXXX.asm** | オルゴール曲の設定ファイル群 | `song_ANPANMAN.asm` 〜 `song_FURUSATO.asm` など多数の楽曲データ |
-| **voice_XXXX.c** | 内蔵音声のソースデータ | `voice_WAN.c`、`voice_DAME.c`、`voice_CHIKO.c` などの短い音声データ |
+| **voice_XXXX.c** | 内蔵音声のソースコード | `voice_WAN.c`、`voice_DAME.c`、`voice_CHIKO.c` などの短い音声データ |
 | **wave_XXXX.asm** | オルゴール曲の音源波形データ | `wave_SIN14.asm`、`wave_RING3.asm`、`wave_SHEPARD.asm` など |
 
 ---
