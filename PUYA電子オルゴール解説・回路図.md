@@ -117,8 +117,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 更新情報
-- **2026/10/05 (Rev 1.2)**: `voiceS_GRADUATE` プロジェクトのカスタムフォルダを公開。一部バグ修正とアップデート。
-- **2026/10/03**: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。SPI-ADPCMサポート。
+- **2026/10/14**: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。SPI-ADPCMサポート。
 
 </details>
 
