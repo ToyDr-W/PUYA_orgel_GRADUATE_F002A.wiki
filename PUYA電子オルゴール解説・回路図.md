@@ -117,8 +117,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
-- **2026/10/14**: 初版リリース v1.0.0 (GitHub開始時、安定版)。SPI-ADPCMサポート。
-
+- **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
 </details>
 
 ---
