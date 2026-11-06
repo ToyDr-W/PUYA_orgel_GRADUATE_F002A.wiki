@@ -25,6 +25,23 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 ---
 
+### 🛠️ 現役ドクターの皆様へ：修理報告・カルテ募集中！
+本プログラム（PUYA_orgelシリーズ）を活用し、おもちゃのマイコン換装やオルゴール化による修理（蘇生）に成功しましたら、ぜひ知見をご共有ください！
+皆様が残した1つのカルテが、全国の同志の「次の臨床」を支える大きな力になります。
+
+#### 👉 **[おもちゃ修理・マイコン換装 報告フォームからカルテを投稿する](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/issues)**
+（Issues画面右上の「New issue」ボタンをクリックし、報告フォームを選択）
+<p align="center">
+  <br>
+  <a href="https://youtu.be/OHc7AwMBYVM?si=gm93Tp4iBv0YjcbH">
+<img src="https://github.com/user-attachments/assets/36ef7815-7113-41d0-aee8-45531e684696" alt="251011_NATURE" width="45%">
+  <br>
+       <em>▶️ YouTubeで動作確認動画を再生する</em>
+  </a>
+</p>
+
+---
+
 ## 🛠 仕様・動作パラメーター (技術情報)
 おもちゃの仕様に合わせて、ソースコード内のコメントアウトや設定値を調整して使用します。
 
