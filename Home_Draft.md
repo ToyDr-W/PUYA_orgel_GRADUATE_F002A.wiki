@@ -87,13 +87,13 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 ## 📊 回路図・基板レイアウト・プロトタイプ
 
-新人ドクターを迎えてマイコン換装の技術も次世代への承継を念頭に、我流のやり方を見直しました。
-初心者でも簡単に無料で新しい部品を使った回路が作れる「EasyEDA」というオンラインソフトと、日本語での導入チュートリアルを見つけました。
-部品ライブラリに PY32F002A あり、基板レイアウトの練習がてら、オリジナル基板の発注までを一気通貫で体験してみました。
+> 💡 **Circuit Schematic Version Notice**
+> 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」に対応した最新のピン割り当て・回路図**を掲載しています。
+> 
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5d061bb9-e4ac-4426-93e8-1664690587ff" alt="回路図 (Circuit Schematic)" width="80%">
+
   <br>
   <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
 </p>
@@ -104,14 +104,14 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-  <img src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" alt="基板レイアウト 表面" width="45%">
+
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-  <img src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" alt="基板レイアウト 裏面" width="45%">
+
   <br>
-  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
+  <em>▲ 基板レイアウト裏面（メッシュGNDパターン仕様）</em>
   <br>
 </p>
 
@@ -149,6 +149,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/11/07**: v1.0.1 フォルダ構成の見直し 新旧プロジェクト別にフォルダ作成し、TOP画面の視認性を大幅に改善
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
 </details>
 
@@ -161,4 +162,3 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 - **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/527)
 - **実機動作動画**: [YouTube 動作確認動画 ↗](https://youtu.be/FwJ6YM8uWrc222)
 - **開発環境・基板設計ツール**: Keil MDK uVision5 / EasyEDA STD / JLCPCB
-- **EasyEDA チュートリアル**: [ 日本語での導入チュートリアル ↗ ](https://youtu.be/f1jv_B2dU3c?si=TX5pJxuUM355UPdr)
