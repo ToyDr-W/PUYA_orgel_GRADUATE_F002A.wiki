@@ -19,7 +19,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 ## 🌟 プロジェクトの概要と特徴
 - **高音質再生**: SPI接続のフラッシュメモリ（または内蔵）から、IMA-ADPCM形式の音声をクリアに再生。
-- **おもちゃ修理に最適**: 16ピン/20ピン仕様の回路をベースに、CdS（光センサ）や各種スイッチ（SW1、CVD0）によるトリガー再生に対応。
+- **おもちゃ修理に最適**: 8ピン/16ピン仕様の回路をベースに、CdS（光センサ）や各種スイッチ（SW1、CVD0）によるトリガー再生に対応。
 - **面実装（SMD）の練習基板**: JLCPCB等の格安基板製造サービスを活用し、ドクターの面実装技術向上を兼ねた設計。
 - **低コスト**: 10cm角の基板に6〜9枚を面付け可能（1枚あたり数十円の超低コスト）。
 
@@ -33,10 +33,10 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 （Issues画面右上の「New issue」ボタンをクリックし、報告フォームを選択）
 <p align="center">
   <br>
-  <a href="https://youtu.be/OHc7AwMBYVM?si=gm93Tp4iBv0YjcbH">
-<img src="https://github.com/user-attachments/assets/36ef7815-7113-41d0-aee8-45531e684696" alt="251011_NATURE" width="45%">
+  <a href="https://youtu.be/FwJ6YM8uWrc222">
+<img width="45%" alt="261004_SNOW_MIKU" src="https://github.com/user-attachments/assets/acd4ddbc-037a-4638-8822-6f3d534f3b81" />
   <br>
-       <em>▶️ YouTubeで動作確認動画を再生する</em>
+       <em>▶️ YouTubeで動作確認動画を再生する ↗</em>
   </a>
 </p>
 
@@ -47,7 +47,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 - **音声出力モード**: `BTL=3` （ブリッジ出力による大音量化）
 - **音量制限**: 内部回路およびプログラム側で減衰率（例: 60%）をコントロール可能。
-- **インジケータ**: LED 2個連動（音声再生のピッチや強弱に同期して点灯）。
+- **インジケータ**: 16ピンでは `LED 2個連動`（音声再生のピッチや強弱に同期して点灯）。
 
 ---
 
@@ -56,8 +56,9 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 > [!NOTE]
 > フォルダ構成を一段深めて階層化し、GitHub上での視認性とアクセス性を大幅に向上させています。
 > 
-> 本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
-> 
+
+本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
+
 
 | フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
 | :---- | :--- | :--- |
@@ -87,31 +88,44 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 ## 📊 回路図・基板レイアウト・プロトタイプ
 
+> [!NOTE]
 > 💡 **Circuit Schematic Version Notice**
 > 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」に対応した最新のピン割り当て・回路図**を掲載しています。
 > 
 
+ハードウェア構成及び基板レイアウト例は、別リポジトリの `PUYA_orgel_SW_F002A_SPI_BTL` を使っています。（再掲します。）
+
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-
+<img width="80%" alt="PUYA_orgel_F002A_16_SPI_BTL" src="https://github.com/user-attachments/assets/f982b324-94f2-4dc4-b9b8-7fbbcd5714e6" />
   <br>
-  <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
+  <em>▲ orgel_GRADUATE_F002A_16 回路図</em>
+  <br>
+  <br>
+<img width="80%" alt="PUYA_orgel_F002A_8_SPI_BTL" src="https://github.com/user-attachments/assets/5aa26d75-bc4f-4158-be0e-1b68986c8a6d" />
+  <br>
+  <em>▲ orgel_GRADUATE_F002A_8 回路図</em>
+  <br>
 </p>
 
-<br>
 
 ### 🗺 基板レイアウト (PCB Layout)
 
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-
+<img width="40%" alt="PUYA_orgel_F002A_16_SPI_BTL (1)" src="https://github.com/user-attachments/assets/1416b5d8-1c3f-485d-825f-c15140335434" />
+<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (1)" src="https://github.com/user-attachments/assets/e26ad868-0912-4b9e-adb2-910650182b92" />
+  <br>
+<img width="40%" alt="PUYA_orgel_F002A_16_SPI_BTL (2)" src="https://github.com/user-attachments/assets/0cbb202c-fad3-4553-b1bc-b9904ca9d3f0" />
+<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (2)" src="https://github.com/user-attachments/assets/865ef848-0649-4132-b0e5-b926eb1e458e" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-
+<img width="40%" alt="PUYA_orgel_F002A_16_SPI_BTL (3)" src="https://github.com/user-attachments/assets/4701d556-f6dd-4c02-8627-535bc64901a4" />
+<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (3)" src="https://github.com/user-attachments/assets/a5abd468-4d61-491d-a45d-bd2fa0465c16" />
   <br>
-  <em>▲ 基板レイアウト裏面（メッシュGNDパターン仕様）</em>
+  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
 </p>
 
@@ -149,7 +163,10 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
-- **2026/11/07**: v1.0.1 フォルダ構成の見直し 新旧プロジェクト別にフォルダ作成し、TOP画面の視認性を大幅に改善
+- **2026/11/08**: v1.0.4 回路図・基板レイアウト例を変更 ピン割り当て変更を反映して更新
+- **2026/11/08**: v1.0.3 メインソースのupdate `SPIのISP書き込み` に対応してピン割り当てを変更
+- **2026/11/08**: v1.0.2 アプリソースのupdate `apl_SW_GRADUATE.c` を `SPIのISP書き込み` に対応
+- **2026/11/08**: v1.0.1 フォルダ構成の見直し 新旧プロジェクト別にフォルダ作成し、TOP画面の視認性を大幅に改善
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
 </details>
 
@@ -160,5 +177,4 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 
 - **開発者ブログ**: [PUYA電子オルゴールVer1_4 (ADPCMをサポート) - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-1077.html)
 - **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/527)
-- **実機動作動画**: [YouTube 動作確認動画 ↗](https://youtu.be/FwJ6YM8uWrc222)
 - **開発環境・基板設計ツール**: Keil MDK uVision5 / EasyEDA STD / JLCPCB
