@@ -123,7 +123,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
   <br>
   <br>
 <img width="35%" alt="PUYA_orgel_F002A_16_SPI_BTL (3)" src="https://github.com/user-attachments/assets/4701d556-f6dd-4c02-8627-535bc64901a4" />
-<img width="40%" alt="PUYA_orgel_F002A_8_SPI_BTL (3)" src="https://github.com/user-attachments/assets/a5abd468-4d61-491d-a45d-bd2fa0465c16" />
+<img width="39%" alt="PUYA_orgel_F002A_8_SPI_BTL (3)" src="https://github.com/user-attachments/assets/a5abd468-4d61-491d-a45d-bd2fa0465c16" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
