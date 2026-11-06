@@ -93,7 +93,7 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 > 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」に対応した最新のピン割り当て・回路図**を掲載しています。
 > 
 
-ハードウェア構成及び基板レイアウト例は、別リポジトリの `PUYA_orgel_SW_F002A_SPI_BTL` を使っています。（再掲します。）
+ハードウェア構成及び基板レイアウト例は、[別リポジトリの `PUYA_orgel_SW_F002A_SPI_BTL` ](https://github.com/ToyDr-W/PUYA_orgel_SW_SPI_BTL/wiki)を使っています。（再掲します。）
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
