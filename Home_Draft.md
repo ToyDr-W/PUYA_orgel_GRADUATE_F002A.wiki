@@ -58,14 +58,14 @@ Welcome to the PUYA_orgel_GRADUATE_F002A wiki!
 > 
 > それまでの間、最新の回路図およびプログラム一式をダウンロードするには、
 > [ここをクリックしてください。 ⬇️](https://github.com/ToyDr-W/PUYA_orgel_GRADUATE_F002A/archive/refs/heads/main.zip)
-> ダウンロード（69.0 MBのZIPファイル）が直ちに開始されます。
+> ダウンロード（166 MBのZIPファイル）が直ちに開始されます。
 >
 > ---
 >
 > ### 📥 Downloading the Latest Data (Prior to v1.2.0 Official Release)
 > The file made available for download by the developer (Nabari City Tsutsujigaoka Toy Hospital) is updated periodically. When a new update is released, it will not be immediately incorporated into this repository; instead, we will monitor it for a while, and once it has proven stable, we plan to release it as **v1.2.0 (stable version)**.
 > 
-> In the meantime, [please click here to download ⬇️](https://github.com/ToyDr-W/PUYA_orgel_GRADUATE_F002A/archive/refs/heads/main.zip) the latest circuit diagrams and the complete set of programs. The download (69.0 MB ZIP file) will begin immediately.
+> In the meantime, [please click here to download ⬇️](https://github.com/ToyDr-W/PUYA_orgel_GRADUATE_F002A/archive/refs/heads/main.zip) the latest circuit diagrams and the complete set of programs. The download (166 MB ZIP file) will begin immediately.
 > 
 
 
